@@ -1,0 +1,15 @@
+# Fail-closed portfolio allowlist. This directory contains logical data files up
+# to roughly 1 GB, scraped HTML, generated plots, notebook exports, and IDE state.
+*
+
+!.gitignore
+!README.md
+!LICENSE
+!LICENSE.md
+
+# Selected original notebooks that tell the clearest end-to-end Python story
+!DataScraping-index.ipynb
+!MetaKaggle–Analysis.ipynb
+!MetaKaggle-CompetitionAnalysis.ipynb
+!MetaKaggle-Final.ipynb
+
